@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+
+# Environment variables — NEVER commit this
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tool-specific (Claude Code, ruflo, claude-flow)
+.claude/
+.claude-flow/
+.swarm/
+.mcp.json
+
+# Database files
+*.db
+ruvector.db
+
+# Large AI datasets (1GB+) — store on cloud storage, not git
+data_library/
+dataset/
+ai_engine/data/
+
+# Scratch / working files
+scratch/
+
+# Duplicate/accidental nested project
+backend/
